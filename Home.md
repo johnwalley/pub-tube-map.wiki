@@ -1,3 +1,4 @@
 Welcome to the pub-tube-map wiki!
 
-[Examples](examples)
+* [Examples](../Examples)
+* [Useful Links](../Useful-Links)

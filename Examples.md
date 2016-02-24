@@ -3,6 +3,10 @@ Here are some examples of the art form:
 * [Chunderground - Alex Rea](http://phil.alexrea.net/underground.pdf)
 * [Pub Stops of Cambridge](http://www.mapstop.co.uk/product9031_Pub-Stops-of-Cambridge---Tube-Maps.aspx)
 * https://pbs.twimg.com/media/CPMwV_aWsAA3V9s.png
+* http://www.mappery.com/map-of/Cambridge-Pub-Map
+* http://www.ast.cam.ac.uk/ioa/meetings/hiz11/img2/Places2Drink_web.pdf
+
+* http://www.the-forest.org.uk/chips/
 
 And some I've spotted when out and about in Cambridge:
 
